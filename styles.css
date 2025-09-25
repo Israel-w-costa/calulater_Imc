@@ -102,4 +102,9 @@ button:hover {
         font-size:0.6rem ;
         padding: 1rem;
     }
+    .container-result {
+        letter-spacing: 0;
+        padding: 0.5rem;
+    } 
+
 }
