@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding:0 ;
+    box-sizing: border-box;
+}
+
+html{
+    overflow-y: hidden;
+}
+
+.container{
+    background-color: rgb(249, 249, 74);
+    border: 1px solid rgb(249, 249, 74);
+    border-radius: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+    width: 60%;
+    max-height: 60rem;
+    margin: 2rem auto;
+}
+
+header {
+    text-align: center;
+    text-wrap: nowrap;
+    padding: 2rem;
+}
+
+hr {
+    color: black;
+    border: 2px solid black;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 4rem;
+}
+ form > div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+ }
+
+input{
+    min-width: 40vw;
+    padding: 0.5rem;
+    border: 1px solid;
+    border-radius: 3px;
+}
+
+input::placeholder {
+    color: rgb(21, 31, 31);
+}
+
+button {
+    background-color: black;
+    color: rgb(249, 249, 74);
+    padding: 1rem;
+    min-width: 10vw;
+    border: 1px solid;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color:rgb(154, 154, 66) ;
+    color: black;
+    border:1px solid rgb(233, 233, 146) ;
+}
+
+.container-result {
+    display: none;
+    background-color: black;
+    color: #ffffff;
+    padding: 1rem;
+    text-align: center;
+    letter-spacing: 0.1rem;
+    font-size: 1rem;
+    margin:0 auto 1rem auto;
+    width: 40vw;
+    height: 6rem;
+}
+
+
+@media (max-width:720px) {
+    body {
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+    
+    header{
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width:460px) {
+    header{
+        font-size:0.6rem ;
+        padding: 1rem;
+    }
+}
